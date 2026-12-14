@@ -31,7 +31,7 @@ requests>=2.33.0
 
 # Security: pin vulnerable transitive dependencies
 pillow>=13.0.0  # Fix out-of-bounds write on PSD images
-protobuf>=7.36.2  # Fix JSON recursion depth bypass
+protobuf>=7.37.0  # Fix JSON recursion depth bypass
 pyasn1>=0.6.5  # Fix DoS in decoder
 virtualenv>=21.15.14  # Fix TOCTOU directory creation
 filelock>=4.5.0  # Fix TOCTOU symlink attacks
