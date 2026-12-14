@@ -17,7 +17,7 @@ urllib3>=2.5.0
 
 # Content safety
 profanity-check
-google-api-python-client>=2.203.0
+google-api-python-client>=2.204.1
 
 # Development dependencies (optional for production)
 pytest>=8.0.0
