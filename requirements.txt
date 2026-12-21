@@ -33,7 +33,7 @@ requests>=2.33.0
 pillow>=13.0.0  # Fix out-of-bounds write on PSD images
 protobuf>=7.37.0  # Fix JSON recursion depth bypass
 pyasn1>=0.6.5  # Fix DoS in decoder
-virtualenv>=21.17.3  # Fix TOCTOU directory creation
+virtualenv>=21.19.0  # Fix TOCTOU directory creation
 filelock>=4.5.0  # Fix TOCTOU symlink attacks
 
 # Force urllib3 update for security
